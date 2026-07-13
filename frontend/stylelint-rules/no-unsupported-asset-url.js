@@ -20,6 +20,10 @@
  */
 import stylelint from 'stylelint';
 import {
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
+
 	containsAssetExtension,
 	isAbsolutePath,
 	isPublicRelative,
